@@ -1,0 +1,16 @@
+pkgbase = micro-bundle
+	pkgdesc = Micro editor and all its dependencies from local storage
+	pkgver = 1.0
+	pkgrel = 1
+	arch = x86_64
+	license = custom
+	source = micro-2.0.15-2-x86_64.pkg.tar.zst
+	source = filesystem-2025.10.12-1-any.pkg.tar.zst
+	source = iana-etc-20260425-1-any.pkg.tar.zst
+	source = tzdata-2026b-1-x86_64.pkg.tar.zst
+	source = glibc-2.43+r22+g8362e8ce10b2-1-x86_64.pkg.tar.zst
+	source = linux-api-headers-6.19-1-x86_64.pkg.tar.zst
+	source = hicolor-icon-theme-0.18-1-any.pkg.tar.zst
+	sha256sums = SKIP
+
+pkgname = micro-bundle
